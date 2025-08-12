@@ -7,4 +7,9 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+        <Compile Remove="Test_Qsort\**\*.cs"/>
+        <None Remove="Test_Qsort\**\*"/>
+        <EmbeddedResource Remove="Test_Qsort\**\*"/>
+    </ItemGroup>
 </Project>
